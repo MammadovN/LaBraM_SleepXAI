@@ -1,0 +1,6 @@
+1000 test epochs (200 per stage), layer 11
+
+rho_plv_vs_cross_attention: median 0.0376, mean 0.0384 ± 0.1946, Wilcoxon vs 0 p = 5.43e-10
+   per stage: Wake 0.032, N1 0.062, N2 0.058, N3 0.005, REM 0.035
+rho_spectral_vs_attention: median 0.0024, mean -0.0014 ± 0.0867, Wilcoxon vs 0 p = 0.947
+   per stage: Wake 0.040, N1 -0.009, N2 -0.048, N3 -0.014, REM 0.025

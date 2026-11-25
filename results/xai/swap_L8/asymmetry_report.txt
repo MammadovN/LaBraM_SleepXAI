@@ -1,0 +1,27 @@
+Asymmetry index AI = (F->O - O->F) / (F->O + O->F); 'F' = first input channel block.
+A sign flip after swapping means the asymmetry is tied to the electrode, not to the token position.
+
+ seed stage  normal_AI  swapped_AI  sign_flipped  welch_t          p
+    0  Wake   -0.06622    -0.04519         False   -13.35  1.702e-40
+    0    N1   0.004874    -0.09705          True    43.27          0
+    0    N2   -0.03515     -0.1659         False    107.8          0
+    0    N3    -0.1587     -0.2486         False    32.91 1.778e-214
+    0   REM    0.01951     -0.1218          True    68.47          0
+    1  Wake    -0.1605    -0.03096         False   -88.96          0
+    1    N1   -0.06352     -0.0709         False    3.888   0.000102
+    1    N2    -0.0778    -0.07576         False   -2.147    0.03178
+    1    N3    -0.1755    -0.08517         False   -40.44 1.241e-305
+    1   REM   -0.05524    -0.07988         False    16.48  2.741e-60
+    2  Wake    -0.1339     0.02533          True   -84.74          0
+    2    N1   -0.01726    -0.04756         False     15.2  2.146e-51
+    2    N2    -0.0591    -0.08726         False    29.17 3.779e-184
+    2    N3    -0.1772      -0.137         False   -18.45   3.27e-73
+    2   REM   -0.01764     -0.0863         False    42.81          0
+
+       n_seeds  flipped  significant  normal_AI  swapped_AI
+stage                                                      
+Wake         3        1            3    -0.1202    -0.01694
+N1           3        1            3    -0.0253    -0.07184
+N2           3        0            3   -0.05735     -0.1096
+N3           3        0            3    -0.1705     -0.1569
+REM          3        1            3   -0.01779    -0.09598

@@ -1,0 +1,24 @@
+AGE (Sleep-EDF-78 test, n = 15 subjects, scores averaged over 5 seeds; Spearman rho, p)
+  age vs macro_f1_A     rho -0.208  p 0.458
+  age vs macro_f1_B     rho -0.521  p 0.047
+  age vs kappa_A        rho -0.428  p 0.112
+  age vs gain_macro_f1  rho +0.208  p 0.458
+  age vs f1_N1_A        rho +0.571  p 0.026
+  < 60 y (n = 8): A macro-F1 0.717, B 0.684, gain +0.033
+  >= 60 y (n = 7): A macro-F1 0.689, B 0.637, gain +0.052
+  per subject (age, A, B, gain): 25 0.745 0.698 +0.047; 27 0.772 0.748 +0.024; 28 0.748 0.725 +0.023; 31 0.610 0.602 +0.007; 51 0.766 0.726 +0.040; 51 0.776 0.716 +0.060; 54 0.732 0.703 +0.029; 57 0.588 0.550 +0.037; 66 0.804 0.771 +0.033; 67 0.754 0.655 +0.099; 67 0.582 0.529 +0.054; 71 0.577 0.543 +0.034; 74 0.705 0.677 +0.028; 85 0.787 0.690 +0.097; 95 0.616 0.593 +0.023
+
+ERRORS (confusion matrices summed over 5 seeds; rows = true stage)
+  recall Wake  A 0.907  B 0.898  diff +0.010
+  recall N1    A 0.411  B 0.327  diff +0.083
+  recall N2    A 0.838  B 0.838  diff +0.000
+  recall N3    A 0.773  B 0.722  diff +0.051
+  recall REM   A 0.795  B 0.713  diff +0.082
+  confusions fewer in A than in B (B count - A count, over 5 seeds, true -> predicted):
+      REM -> N2    +1652  (B 4242, A 2590)
+       N1 -> REM   +1127  (B 4524, A 3397)
+       N2 -> REM   +995  (B 5545, A 4550)
+       N3 -> N2    +705  (B 3860, A 3155)
+      REM -> N1    +453  (B 2941, A 2488)
+     Wake -> N1    +447  (B 4327, A 3880)
+  total errors: A 37902, B 43204

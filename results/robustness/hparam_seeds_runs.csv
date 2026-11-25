@@ -1,0 +1,7 @@
+run,lr,layer_decay,balance,time_embed,normalization,seed,git_commit,best_epoch,val_macro_f1,val_kappa,val_accuracy,val_f1_N1,minutes
+hp_lr0.0005_ld0.65_seed1,0.0005,0.65,none,interpolate,uv100,1,fc06852,10,0.7334,0.7045,0.7814,0.4082,93.0
+hp_lr0.0002_ld0.75_seed1,0.0002,0.75,none,interpolate,uv100,1,fc06852,5,0.7308,0.7064,0.784,0.4124,92.7
+hp_lr0.0002_ld0.65_seed1,0.0002,0.65,none,interpolate,uv100,1,fc06852,10,0.7287,0.6988,0.7761,0.4014,93.2
+hp_lr0.0002_ld0.65_seed2,0.0002,0.65,none,interpolate,uv100,2,fc06852,8,0.7264,0.6958,0.777,0.4066,92.6
+hp_lr0.0002_ld0.75_seed2,0.0002,0.75,none,interpolate,uv100,2,fc06852,8,0.7243,0.6908,0.7723,0.4125,92.8
+hp_lr0.0005_ld0.65_seed2,0.0005,0.65,none,interpolate,uv100,2,fc06852,8,0.7242,0.6956,0.7764,0.3978,92.8

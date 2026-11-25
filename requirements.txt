@@ -1,0 +1,12 @@
+# Versions of the environment the thesis was run in (conda env "labram", Python 3.11)
+torch==2.7.1          # install the CUDA build that matches your GPU from pytorch.org
+timm==0.4.12          # must stay at 0.4.x (model registry API used by LaBraM)
+einops==0.8.2
+numpy==1.26.4
+scipy==1.17.1
+pandas==1.5.3
+scikit-learn==1.9.0
+mne==1.12.1
+matplotlib==3.10.9
+pyyaml==6.0.3
+xlrd==2.0.1          # reads PhysioNet's SC-subjects.xls (age, sex)

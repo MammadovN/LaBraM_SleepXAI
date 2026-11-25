@@ -1,0 +1,35 @@
+Shape of one input: (2, 30, 200) = (channels, patches, samples per patch); epoch 0 label Wake, min -0.898, max 1.015 (µV/100)
+Value range over 2000 random training epochs (µV/100): 0.5/2.5/50/97.5/99.5 percentiles -0.583 / -0.305 / -0.000 / 0.304 / 0.588
+  samples within ±2: 100.00 %; epochs whose peak exceeds ±2: 0.2 % (Wake 0.7 %, N1 0.0 %, N2 0.0 %, N3 0.0 %, REM 0.0 %)
+
+All 6 experiments: train / val / test share no subject (asserted).
+Every Sleep-EDF-20 subject is in exactly one test fold (asserted).
+
+Class counts per part:
+      split  part  subjects  epochs  Wake    N1    N2   N3   REM
+      edf78 train        55  139722 48589 15775 48623 8573 18162
+      edf78   val         8   16330  4230  1805  6573 1610  2112
+      edf78  test        15   39417 13122  3942 13936 2856  5561
+edf20_fold0 train        14   29242  5915  2070 12421 3620  5216
+edf20_fold0   val         2    4383   684   197  1980  570   952
+edf20_fold0  test         4    8682  1685   537  3398 1513  1549
+edf20_fold1 train        14   29836  5782  2071 12474 3756  5753
+edf20_fold1   val         2    3698   623   148  1521  757   649
+edf20_fold1  test         4    8773  1879   585  3804 1190  1315
+edf20_fold2 train        14   30313  6015  1849 12497 4339  5613
+edf20_fold2   val         2    4809  1118   343  1962  617   769
+edf20_fold2  test         4    7185  1151   612  3340  747  1335
+edf20_fold3 train        14   28894  5461  2222 12356 3848  5007
+edf20_fold3   val         2    4670  1347   144  1582  651   946
+edf20_fold3  test         4    8743  1476   438  3861 1204  1764
+edf20_fold4 train        14   28752  5507  1687 11991 4476  5091
+edf20_fold4   val         2    4631   684   485  2412  178   872
+edf20_fold4  test         4    8924  2093   632  3396 1049  1754
+
+Sleep-EDF-20 folds:
+ fold test_subjects val_subjects  n_train
+    0      1 7 8 14         9 16       14
+    1    5 10 17 18         0 11       14
+    2      3 4 6 13         2 17       14
+    3     0 9 11 19        14 15       14
+    4    2 12 15 16         4 10       14

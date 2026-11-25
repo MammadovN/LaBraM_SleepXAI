@@ -1,0 +1,21 @@
+metric,pattern,pretrained_no_finetune,random_init,signal
+mean_strength,N2 < REM,1/1,2/10,0/1
+mean_strength,N3 < REM,1/1,4/10,0/1
+global_efficiency,Wake > N1,1/1,9/10,0/1
+global_efficiency,Wake > N3,1/1,7/10,0/1
+global_efficiency,N1 > N3,1/1,4/10,0/1
+global_efficiency,N2 > N3,1/1,4/10,0/1
+global_efficiency,N3 < REM,1/1,4/10,1/1
+clustering_coefficient,Wake > N1,0/1,2/10,0/1
+clustering_coefficient,Wake > N2,1/1,7/10,0/1
+clustering_coefficient,Wake > N3,1/1,9/10,0/1
+clustering_coefficient,Wake > REM,0/1,2/10,0/1
+clustering_coefficient,N1 > N3,1/1,9/10,0/1
+clustering_coefficient,N3 < REM,1/1,9/10,0/1
+network_entropy,Wake < N1,0/1,2/10,1/1
+network_entropy,Wake < N2,0/1,8/10,1/1
+network_entropy,Wake < N3,1/1,9/10,0/1
+network_entropy,Wake < REM,0/1,2/10,1/1
+network_entropy,N1 < N3,1/1,8/10,0/1
+network_entropy,N1 < REM,0/1,6/10,1/1
+network_entropy,N2 < N3,1/1,7/10,0/1

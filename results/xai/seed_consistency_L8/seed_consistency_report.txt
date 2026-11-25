@@ -1,0 +1,60 @@
+Seed consistency (xai, graph symmetrized)
+
+eta² by layer (mean ± SD over runs):
+  [A] clustering_coefficient  L8:0.25±0.03 L11:0.09±0.07
+  [A] global_efficiency       L8:0.31±0.10 L11:0.08±0.07
+  [A] mean_strength           L8:0.31±0.11 L11:0.09±0.09
+  [A] network_entropy         L8:0.28±0.09 L11:0.18±0.07
+  [B] clustering_coefficient  L8:0.10±0.09 L11:0.19±0.10
+  [B] global_efficiency       L8:0.06±0.06 L11:0.46±0.25
+  [B] mean_strength           L8:0.09±0.08 L11:0.37±0.20
+  [B] network_entropy         L8:0.14±0.10 L11:0.45±0.21
+
+Direction consistency at layer 8 (robust = all runs agree):
+  [A] 32/40 (metric, stage-pair) comparisons robust:
+     mean_strength           Wake < N1
+     mean_strength           Wake < N2
+     mean_strength           Wake < REM
+     mean_strength           N1 > N3
+     mean_strength           N1 < REM
+     mean_strength           N2 > N3
+     mean_strength           N2 < REM
+     mean_strength           N3 < REM
+     global_efficiency       Wake < N1
+     global_efficiency       Wake < N2
+     global_efficiency       Wake < REM
+     global_efficiency       N1 > N3
+     global_efficiency       N1 < REM
+     global_efficiency       N2 > N3
+     global_efficiency       N2 < REM
+     global_efficiency       N3 < REM
+     clustering_coefficient  Wake > N1
+     clustering_coefficient  Wake > N2
+     clustering_coefficient  Wake > REM
+     clustering_coefficient  N1 < N3
+     clustering_coefficient  N1 > REM
+     clustering_coefficient  N2 < N3
+     clustering_coefficient  N2 > REM
+     clustering_coefficient  N3 > REM
+     network_entropy         Wake > N1
+     network_entropy         Wake > N2
+     network_entropy         Wake > REM
+     network_entropy         N1 < N3
+     network_entropy         N1 > REM
+     network_entropy         N2 < N3
+     network_entropy         N2 > REM
+     network_entropy         N3 > REM
+  [B] 7/40 (metric, stage-pair) comparisons robust:
+     global_efficiency       N2 < REM
+     clustering_coefficient  Wake < N1
+     clustering_coefficient  Wake < N2
+     clustering_coefficient  Wake < REM
+     network_entropy         Wake > N1
+     network_entropy         Wake > N2
+     network_entropy         Wake > REM
+
+Robust in every run of every group (4):
+     global_efficiency       N2 < REM
+     network_entropy         Wake > N1
+     network_entropy         Wake > N2
+     network_entropy         Wake > REM

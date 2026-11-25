@@ -1,0 +1,47 @@
+Control graphs, layer 11, patch tokens only (CLS dropped), density 20 %
+
+20 (metric, stage-pair) directions on which all fine-tuned models agree;
+columns = how many control graphs show the same direction:
+
+                metric    pattern pretrained_no_finetune random_init signal
+         mean_strength   N2 < REM                    1/1        2/10    0/1
+         mean_strength   N3 < REM                    1/1        4/10    0/1
+     global_efficiency  Wake > N1                    1/1        9/10    0/1
+     global_efficiency  Wake > N3                    1/1        7/10    0/1
+     global_efficiency    N1 > N3                    1/1        4/10    0/1
+     global_efficiency    N2 > N3                    1/1        4/10    0/1
+     global_efficiency   N3 < REM                    1/1        4/10    1/1
+clustering_coefficient  Wake > N1                    0/1        2/10    0/1
+clustering_coefficient  Wake > N2                    1/1        7/10    0/1
+clustering_coefficient  Wake > N3                    1/1        9/10    0/1
+clustering_coefficient Wake > REM                    0/1        2/10    0/1
+clustering_coefficient    N1 > N3                    1/1        9/10    0/1
+clustering_coefficient   N3 < REM                    1/1        9/10    0/1
+       network_entropy  Wake < N1                    0/1        2/10    1/1
+       network_entropy  Wake < N2                    0/1        8/10    1/1
+       network_entropy  Wake < N3                    1/1        9/10    0/1
+       network_entropy Wake < REM                    0/1        2/10    1/1
+       network_entropy    N1 < N3                    1/1        8/10    0/1
+       network_entropy   N1 < REM                    0/1        6/10    1/1
+       network_entropy    N2 < N3                    1/1        7/10    0/1
+
+eta² (stage effect size) per graph source:
+metric                                         clustering_coefficient  global_efficiency  mean_strength  modularity_Q  network_entropy
+kind                   source                                                                                                         
+finetuned              edf78_A_seed0                            0.107              0.070          0.100         0.114            0.213
+                       edf78_A_seed1                            0.230              0.011          0.105         0.015            0.109
+                       edf78_A_seed2                            0.040              0.025          0.063         0.072            0.136
+                       edf78_A_seed3                            0.141              0.136          0.192         0.130            0.293
+                       edf78_A_seed4                            0.088              0.218          0.280         0.146            0.289
+pretrained_no_finetune pretrained_no_finetune                   0.006              0.159          0.338         0.007            0.021
+random_init            random_init_seed0                        0.059              0.031          0.021         0.006            0.058
+                       random_init_seed1                        0.014              0.041          0.031         0.054            0.054
+                       random_init_seed2                        0.070              0.025          0.102         0.094            0.084
+                       random_init_seed3                        0.055              0.106          0.148         0.065            0.116
+                       random_init_seed4                        0.049              0.044          0.106         0.052            0.122
+                       random_init_seed5                        0.075              0.055          0.045         0.055            0.132
+                       random_init_seed6                        0.043              0.031          0.050         0.027            0.062
+                       random_init_seed7                        0.005              0.030          0.048         0.004            0.003
+                       random_init_seed8                        0.093              0.083          0.182         0.032            0.112
+                       random_init_seed9                        0.037              0.066          0.063         0.009            0.070
+signal                 signal_spectral                          0.038              0.093          0.367         0.010            0.011

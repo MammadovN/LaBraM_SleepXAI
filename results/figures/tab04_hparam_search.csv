@@ -1,0 +1,12 @@
+step,lr,layer_decay,balance,time_embed,normalization,best_epoch,val_macro_f1,val_kappa,val_accuracy,val_f1_N1
+1,0.0002,0.65,none,interpolate,uv100,8,0.732,0.7032,0.7826,0.4055
+1,0.0005,0.65,none,interpolate,uv100,9,0.7307,0.6878,0.7671,0.4343
+1,0.0002,0.75,none,interpolate,uv100,9,0.7295,0.6901,0.7693,0.4336
+1,0.0005,0.75,none,interpolate,uv100,6,0.7258,0.6905,0.7702,0.4042
+1,0.0002,0.9,none,interpolate,uv100,4,0.7229,0.7042,0.7867,0.3766
+1,0.0005,0.9,none,interpolate,uv100,6,0.7204,0.6836,0.7656,0.3961
+2,0.0002,0.65,weighted_loss,interpolate,uv100,12,0.7052,0.6545,0.7361,0.4181
+2,0.0002,0.65,oversample,interpolate,uv100,13,0.7001,0.6526,0.7389,0.392
+3,0.0002,0.65,none,copy,uv100,9,0.7287,0.6948,0.7734,0.4294
+4,0.0002,0.65,none,interpolate,zscore,9,0.6976,0.6633,0.7521,0.4248
+4,0.0002,0.65,none,interpolate,night,8,0.6952,0.6594,0.75,0.3954

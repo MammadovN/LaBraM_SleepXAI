@@ -1,0 +1,44 @@
+1. age groups (subjects)
+   25-34: 20
+   45-54: 14
+   55-64: 8
+   65-74: 20
+   85-94: 12
+   95-101: 4
+   total 78
+
+2. nights per subject: 1 night(s): 3 subjects, 2 night(s): 75 subjects
+   epochs per night after the wake trim
+   nights 153, min 672, median 1127 (9.4 h), max 2667
+
+3. signals of an SC recording (EDF header of the first night)
+         label  rate_hz             transducer                                prefilter
+    EEG Fpz-Cz    100.0     Ag-AgCl electrodes HP:0.5Hz LP:100Hz [enhanced cassette BW]
+     EEG Pz-Oz    100.0     Ag-AgCl electrodes HP:0.5Hz LP:100Hz [enhanced cassette BW]
+EOG horizontal    100.0     Ag-AgCl electrodes HP:0.5Hz LP:100Hz [enhanced cassette BW]
+Resp oro-nasal      1.0 Oral-nasal thermistors                       HP:0.03Hz LP:0.9Hz
+ EMG submental      1.0     Ag-AgCl electrodes           HP:16Hz Rectification LP:0.7Hz
+   Temp rectal      1.0      Rectal thermistor                                         
+  Event marker      1.0          Marker button                    Hold during 2 seconds
+
+4. recording length
+   nights 153, min 17.0 h, median 23.0 h, max 24.0 h
+
+5. unscored '?' epochs
+   1335 epochs inside the signal; in runs that last to the end of the recording: 1153 (86.4%, 6 nights); in the last 10 % of the recording: 48.2%
+
+6. folder sizes
+   raw data/SleepEDF_Raw: 7.6 GB (10^9 bytes)
+   processed data/sleepedf: 9.4 GB (10^9 bytes)
+
+7. band-pass filter (MNE 1.12.1, 100 Hz)
+   length 661 taps = 6.61 s
+   -6 dB at 0.25 Hz and 47.50 Hz
+   at 50 Hz: -45.1 dB
+   pass-band 0.5-45.0 Hz: max deviation 0.030 dB
+
+8. patch encoder (TemporalConv)
+   first convolution: 200 samples -> 25 positions x 8 filters = 200 values per token
+   parameters: conv1 128, norm1 16, conv2 200, norm2 16, conv3 200, norm3 16
+   total 576
+   whole classifier (LaBraM-Base + head): 5,830,541 parameters

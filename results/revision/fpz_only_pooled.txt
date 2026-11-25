@@ -1,0 +1,5 @@
+Pooled test predictions over all CV folds
+
+  group  folds  epochs  accuracy  macro_f1  kappa  f1_Wake  f1_N1  f1_N2  f1_N3  f1_REM
+  A_2ch      5   42307    0.8178    0.7385 0.7497   0.8810 0.3129 0.8696 0.8847  0.7443
+A_FpzCz      5   42307    0.8015    0.7233 0.7291   0.8562 0.2943 0.8605 0.8778  0.7274

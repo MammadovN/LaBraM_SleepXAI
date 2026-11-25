@@ -1,0 +1,6 @@
+Validation-only hyper-parameter search (sorted by validation macro-F1)
+
+              run     lr  layer_decay balance  time_embed normalization  seed git_commit  best_epoch  val_macro_f1  val_kappa  val_accuracy  val_f1_N1  minutes
+ hpB_lr5e-4_ld0.9 0.0005         0.90    none interpolate         uv100     0    29eb3aa           4        0.6808     0.6493        0.7445     0.3291     98.6
+ hpB_lr2e-4_ld0.9 0.0002         0.90    none interpolate         uv100     0    e174d4b           9        0.6728     0.6172        0.7133     0.3539    127.9
+hpB_lr5e-4_ld0.65 0.0005         0.65    none interpolate         uv100     0    29eb3aa           6        0.6627     0.6119        0.7084     0.3248     99.5

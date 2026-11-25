@@ -1,0 +1,19 @@
+{'git_commit': '7718d2ee6258a915e9f7bc1903ec84ebd6acf3f2', 'git_dirty': False}
+[PASS] pretrained loading: 219/223 tensors, missing ['fc_norm.bias', 'fc_norm.weight', 'head.bias', 'head.weight']
+
+Majority-class baseline (class chosen from the training labels):
+      split part majority_class  accuracy  macro_f1  kappa
+      edf78  val             N2    0.4025    0.1148    0.0
+      edf78 test             N2    0.3536    0.1045    0.0
+edf20_fold0  val             N2    0.4517    0.1245    0.0
+edf20_fold0 test             N2    0.3914    0.1125    0.0
+edf20_fold1  val             N2    0.4113    0.1166    0.0
+edf20_fold1 test             N2    0.4336    0.1210    0.0
+edf20_fold2  val             N2    0.4080    0.1159    0.0
+edf20_fold2 test             N2    0.4649    0.1269    0.0
+edf20_fold3  val             N2    0.3388    0.1012    0.0
+edf20_fold3 test             N2    0.4416    0.1225    0.0
+edf20_fold4  val             N2    0.5208    0.1370    0.0
+edf20_fold4 test             N2    0.3805    0.1103    0.0
+
+[PASS] overfit test (64 epochs, 100 steps, lr 1e-4, no regularisation): loss 1.645 -> 0.0311 (min 0.0287), accuracy on the 64 epochs 1.000

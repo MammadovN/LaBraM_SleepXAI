@@ -1,0 +1,41 @@
+group,metric,pair,runs_A_gt_B,n_runs,robust,direction
+A,mean_strength,Wake vs N1,2,5,False,inconsistent
+A,mean_strength,Wake vs N2,3,5,False,inconsistent
+A,mean_strength,Wake vs N3,3,5,False,inconsistent
+A,mean_strength,Wake vs REM,1,5,False,inconsistent
+A,mean_strength,N1 vs N2,3,5,False,inconsistent
+A,mean_strength,N1 vs N3,4,5,False,inconsistent
+A,mean_strength,N1 vs REM,2,5,False,inconsistent
+A,mean_strength,N2 vs N3,4,5,False,inconsistent
+A,mean_strength,N2 vs REM,1,5,False,inconsistent
+A,mean_strength,N3 vs REM,0,5,True,N3 < REM
+A,global_efficiency,Wake vs N1,5,5,True,Wake > N1
+A,global_efficiency,Wake vs N2,4,5,False,inconsistent
+A,global_efficiency,Wake vs N3,5,5,True,Wake > N3
+A,global_efficiency,Wake vs REM,4,5,False,inconsistent
+A,global_efficiency,N1 vs N2,3,5,False,inconsistent
+A,global_efficiency,N1 vs N3,5,5,True,N1 > N3
+A,global_efficiency,N1 vs REM,3,5,False,inconsistent
+A,global_efficiency,N2 vs N3,5,5,True,N2 > N3
+A,global_efficiency,N2 vs REM,1,5,False,inconsistent
+A,global_efficiency,N3 vs REM,0,5,True,N3 < REM
+A,clustering_coefficient,Wake vs N1,5,5,True,Wake > N1
+A,clustering_coefficient,Wake vs N2,5,5,True,Wake > N2
+A,clustering_coefficient,Wake vs N3,5,5,True,Wake > N3
+A,clustering_coefficient,Wake vs REM,5,5,True,Wake > REM
+A,clustering_coefficient,N1 vs N2,4,5,False,inconsistent
+A,clustering_coefficient,N1 vs N3,5,5,True,N1 > N3
+A,clustering_coefficient,N1 vs REM,2,5,False,inconsistent
+A,clustering_coefficient,N2 vs N3,5,5,True,N2 > N3
+A,clustering_coefficient,N2 vs REM,2,5,False,inconsistent
+A,clustering_coefficient,N3 vs REM,0,5,True,N3 < REM
+A,network_entropy,Wake vs N1,0,5,True,Wake < N1
+A,network_entropy,Wake vs N2,0,5,True,Wake < N2
+A,network_entropy,Wake vs N3,0,5,True,Wake < N3
+A,network_entropy,Wake vs REM,0,5,True,Wake < REM
+A,network_entropy,N1 vs N2,3,5,False,inconsistent
+A,network_entropy,N1 vs N3,0,5,True,N1 < N3
+A,network_entropy,N1 vs REM,0,5,True,N1 < REM
+A,network_entropy,N2 vs N3,0,5,True,N2 < N3
+A,network_entropy,N2 vs REM,1,5,False,inconsistent
+A,network_entropy,N3 vs REM,4,5,False,inconsistent

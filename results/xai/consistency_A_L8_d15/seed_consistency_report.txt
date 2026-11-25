@@ -1,0 +1,68 @@
+Seed consistency (xai_patch, graph symmetrized)
+
+eta² by layer (mean ± SD over runs):
+  [A] clustering_coefficient  L8:0.01±0.00 L11:0.12±0.07
+  [A] global_efficiency       L8:0.10±0.03 L11:0.09±0.09
+  [A] mean_strength           L8:0.22±0.06 L11:0.13±0.09
+  [A] network_entropy         L8:0.18±0.06 L11:0.21±0.08
+
+Direction consistency at layer 8 (robust = all runs agree):
+  [A] 28/40 (metric, stage-pair) comparisons robust:
+     mean_strength           Wake > N1
+     mean_strength           Wake > N2
+     mean_strength           Wake > REM
+     mean_strength           N1 < N3
+     mean_strength           N1 > REM
+     mean_strength           N2 < N3
+     mean_strength           N2 > REM
+     mean_strength           N3 > REM
+     global_efficiency       Wake > N1
+     global_efficiency       Wake < N2
+     global_efficiency       Wake < N3
+     global_efficiency       Wake > REM
+     global_efficiency       N1 < N2
+     global_efficiency       N1 < N3
+     global_efficiency       N1 > REM
+     global_efficiency       N2 > REM
+     global_efficiency       N3 > REM
+     clustering_coefficient  Wake < N1
+     clustering_coefficient  N1 > REM
+     network_entropy         Wake < N1
+     network_entropy         Wake < N2
+     network_entropy         Wake > N3
+     network_entropy         Wake < REM
+     network_entropy         N1 > N2
+     network_entropy         N1 > N3
+     network_entropy         N2 > N3
+     network_entropy         N2 < REM
+     network_entropy         N3 < REM
+
+Robust in every run of every group (28):
+     clustering_coefficient  N1 > REM
+     clustering_coefficient  Wake < N1
+     global_efficiency       N1 < N2
+     global_efficiency       N1 < N3
+     global_efficiency       N1 > REM
+     global_efficiency       N2 > REM
+     global_efficiency       N3 > REM
+     global_efficiency       Wake > N1
+     global_efficiency       Wake < N2
+     global_efficiency       Wake < N3
+     global_efficiency       Wake > REM
+     mean_strength           N1 < N3
+     mean_strength           N1 > REM
+     mean_strength           N2 < N3
+     mean_strength           N2 > REM
+     mean_strength           N3 > REM
+     mean_strength           Wake > N1
+     mean_strength           Wake > N2
+     mean_strength           Wake > REM
+     network_entropy         N1 > N2
+     network_entropy         N1 > N3
+     network_entropy         N2 > N3
+     network_entropy         N2 < REM
+     network_entropy         N3 < REM
+     network_entropy         Wake < N1
+     network_entropy         Wake < N2
+     network_entropy         Wake > N3
+     network_entropy         Wake < REM

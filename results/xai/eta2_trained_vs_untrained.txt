@@ -1,0 +1,11 @@
+ layer                 metric  n_finetuned  n_untrained  eta2_finetuned_median  eta2_untrained_median  finetuned_above_all_untrained  U        p   p_fdr
+     8          mean_strength            5           10                 0.2258                 0.0905                              4 45  0.01265 0.03164
+     8      global_efficiency            5           10                 0.1028                0.05331                              1 37   0.1645  0.2056
+     8 clustering_coefficient            5           10               0.008216                 0.0302                              0  9  0.05528 0.07897
+     8           modularity_Q            5           10                0.08924                0.01446                              4 49 0.001332 0.00666
+     8        network_entropy            5           10                 0.1852                0.05991                              4 46 0.007992 0.02664
+    11          mean_strength            5           10                 0.1094                0.05543                              1 36   0.2065  0.2294
+    11      global_efficiency            5           10                0.06837                0.03468                              2 31   0.5135  0.5135
+    11 clustering_coefficient            5           10                 0.1112                0.03909                              4 43  0.02797 0.04662
+    11           modularity_Q            5           10                  0.106                0.03122                              4 43  0.02797 0.04662
+    11        network_entropy            5           10                 0.2138                0.07084                              5 50 0.000666 0.00666

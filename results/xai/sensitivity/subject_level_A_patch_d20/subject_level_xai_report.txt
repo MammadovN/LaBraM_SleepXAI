@@ -1,0 +1,166 @@
+SUBJECT-LEVEL XAI STATISTICS (5 runs averaged per subject)
+Friedman across stages (subjects with every stage) + Wilcoxon post hoc, BH-FDR per layer/graph mode
+
+### layer 8 | graph symmetrized
+                metric  n_subjects  friedman_chi2  friedman_p  kendall_w  friedman_p_fdr
+         mean_strength          14          44.51   5.017e-09     0.7949       2.257e-08
+     global_efficiency          14          44.57   4.881e-09     0.7959       2.257e-08
+clustering_coefficient          14           18.8   0.0008603     0.3357       0.0009679
+       network_entropy          14          41.71   1.912e-08     0.7449       4.302e-08
+          frontal_self          14          40.17   3.989e-08     0.7173        7.18e-08
+        occipital_self          14          26.63   2.363e-05     0.4755       3.038e-05
+  frontal_to_occipital          14          7.829     0.09806     0.1398         0.09806
+  occipital_to_frontal          14          43.03   1.021e-08     0.7684       3.062e-08
+       asymmetry_index          14           30.8   3.363e-06       0.55       5.044e-06
+
+post hoc (p_fdr < 0.05):
+                metric        pair  n_subjects  median_diff  subjects_first_higher  wilcoxon_p     p_fdr
+         mean_strength  Wake vs N1          14      0.01391                     14   0.0001221 0.0005782
+         mean_strength  Wake vs N2          14      0.01317                     13   0.0002441 0.0006866
+         mean_strength Wake vs REM          14      0.02099                     14   0.0001221 0.0005782
+         mean_strength    N1 vs N3          14     -0.01556                      2   0.0006104   0.00134
+         mean_strength   N1 vs REM          14      0.00556                     13   0.0006104   0.00134
+         mean_strength    N2 vs N3          14     -0.01145                      0   0.0001221 0.0005782
+         mean_strength   N2 vs REM          14     0.009794                     13   0.0002441 0.0006866
+         mean_strength   N3 vs REM          14      0.02187                     14   0.0001221 0.0005782
+     global_efficiency  Wake vs N1          14    0.0005307                     11    0.006714   0.01233
+     global_efficiency  Wake vs N3          14   -0.0007126                      2    0.004028  0.007553
+     global_efficiency Wake vs REM          14    0.0009973                     13   0.0002441 0.0006866
+     global_efficiency    N1 vs N2          14   -0.0005095                      0   0.0001221 0.0005782
+     global_efficiency    N1 vs N3          14   -0.0009564                      0   0.0001221 0.0005782
+     global_efficiency   N1 vs REM          14    0.0004884                     12    0.004028  0.007553
+     global_efficiency    N2 vs N3          14   -0.0004544                      0   0.0001221 0.0005782
+     global_efficiency   N2 vs REM          14     0.001241                     14   0.0001221 0.0005782
+     global_efficiency   N3 vs REM          14     0.001722                     14   0.0001221 0.0005782
+clustering_coefficient  Wake vs N2          14      0.00682                     10     0.02454   0.03562
+clustering_coefficient    N1 vs N3          14    -0.006356                      2     0.01074   0.01726
+clustering_coefficient    N2 vs N3          14    -0.009685                      1   0.0002441 0.0006866
+clustering_coefficient   N3 vs REM          14     0.007382                     13   0.0006104   0.00134
+       network_entropy  Wake vs N1          14    -0.003169                      1   0.0002441 0.0006866
+       network_entropy  Wake vs N3          14     0.004738                     11     0.01074   0.01726
+       network_entropy Wake vs REM          14    -0.005582                      0   0.0001221 0.0005782
+       network_entropy    N1 vs N2          14      0.00326                     13    0.001709  0.003496
+       network_entropy    N1 vs N3          14     0.008985                     13   0.0002441 0.0006866
+       network_entropy    N2 vs N3          14     0.005425                     14   0.0001221 0.0005782
+       network_entropy   N2 vs REM          14    -0.004725                      1   0.0002441 0.0006866
+       network_entropy   N3 vs REM          14     -0.01055                      0   0.0001221 0.0005782
+          frontal_self  Wake vs N1          14    0.0009412                     13   0.0003662 0.0009417
+          frontal_self  Wake vs N2          14    0.0008046                     12    0.003052  0.005971
+          frontal_self Wake vs REM          14     0.001401                     14   0.0001221 0.0005782
+          frontal_self    N1 vs N2          14   -0.0004769                      2     0.03528   0.04885
+          frontal_self    N1 vs N3          14     -0.00187                      2   0.0006104   0.00134
+          frontal_self   N1 vs REM          14    0.0003098                     11     0.02026   0.03091
+          frontal_self    N2 vs N3          14    -0.001252                      0   0.0001221 0.0005782
+          frontal_self   N2 vs REM          14    0.0008117                     13   0.0006104   0.00134
+          frontal_self   N3 vs REM          14     0.002006                     14   0.0001221 0.0005782
+        occipital_self  Wake vs N1          14    0.0009302                     13   0.0002441 0.0006866
+        occipital_self  Wake vs N2          14     0.001383                     13   0.0002441 0.0006866
+        occipital_self  Wake vs N3          14     0.001031                     13   0.0008545  0.001788
+        occipital_self Wake vs REM          14      0.00143                     13   0.0002441 0.0006866
+        occipital_self    N1 vs N2          14    0.0001387                     11    0.008545   0.01479
+        occipital_self   N1 vs REM          14    0.0002172                     11     0.02454   0.03562
+        occipital_self    N2 vs N3          14   -0.0001684                      3      0.0166   0.02576
+  frontal_to_occipital  Wake vs N3          14    0.0006547                      9     0.03528   0.04885
+  frontal_to_occipital Wake vs REM          14    0.0004106                     11    0.008545   0.01479
+  frontal_to_occipital   N1 vs REM          14    0.0001999                     11     0.01343    0.0212
+  frontal_to_occipital    N2 vs N3          14    0.0002005                     11     0.01074   0.01726
+  occipital_to_frontal  Wake vs N1          14    0.0006863                     13   0.0002441 0.0006866
+  occipital_to_frontal  Wake vs N2          14    0.0006085                     11    0.008545   0.01479
+  occipital_to_frontal Wake vs REM          14     0.001193                     14   0.0001221 0.0005782
+  occipital_to_frontal    N1 vs N2          14   -0.0003918                      2     0.02454   0.03562
+  occipital_to_frontal    N1 vs N3          14    -0.001232                      1   0.0003662 0.0009417
+  occipital_to_frontal   N1 vs REM          14    0.0003026                     13   0.0003662 0.0009417
+  occipital_to_frontal    N2 vs N3          14    -0.000742                      0   0.0001221 0.0005782
+  occipital_to_frontal   N2 vs REM          14    0.0008237                     13   0.0002441 0.0006866
+  occipital_to_frontal   N3 vs REM          14     0.001522                     14   0.0001221 0.0005782
+       asymmetry_index  Wake vs N1          14     -0.03926                      5     0.02954    0.0422
+       asymmetry_index Wake vs REM          14     -0.05228                      1   0.0008545  0.001788
+       asymmetry_index    N1 vs N2          14      0.03768                     13     0.01074   0.01726
+       asymmetry_index    N1 vs N3          14       0.1178                     13   0.0006104   0.00134
+       asymmetry_index    N2 vs N3          14      0.08102                     13   0.0002441 0.0006866
+       asymmetry_index   N2 vs REM          14     -0.05119                      2    0.003052  0.005971
+       asymmetry_index   N3 vs REM          14      -0.1293                      0   0.0001221 0.0005782
+
+### layer 11 | graph symmetrized
+                metric  n_subjects  friedman_chi2  friedman_p  kendall_w  friedman_p_fdr
+         mean_strength          14          36.17   2.668e-07     0.6459        3.43e-07
+     global_efficiency          14          40.17   3.989e-08     0.7173       5.984e-08
+clustering_coefficient          14          32.57   1.462e-06     0.5816       1.462e-06
+       network_entropy          14          33.66   8.761e-07      0.601       9.856e-07
+          frontal_self          14           51.2   2.027e-10     0.9143       1.168e-09
+        occipital_self          14          45.31   3.421e-09     0.8092       6.503e-09
+  frontal_to_occipital          14          50.69   2.597e-10     0.9051       1.168e-09
+  occipital_to_frontal          14           45.2   3.613e-09     0.8071       6.503e-09
+       asymmetry_index          14          49.31   5.021e-10     0.8806       1.506e-09
+
+post hoc (p_fdr < 0.05):
+                metric        pair  n_subjects  median_diff  subjects_first_higher  wilcoxon_p     p_fdr
+         mean_strength  Wake vs N3          14       0.0166                     12   0.0006104 0.0009471
+         mean_strength    N1 vs N2          14      0.00897                     14   0.0001221 0.0002197
+         mean_strength    N1 vs N3          14      0.02242                     14   0.0001221 0.0002197
+         mean_strength   N1 vs REM          14    -0.007594                      4     0.03528   0.04602
+         mean_strength    N2 vs N3          14     0.009868                     14   0.0001221 0.0002197
+         mean_strength   N2 vs REM          14     -0.01821                      0   0.0001221 0.0002197
+         mean_strength   N3 vs REM          14     -0.02789                      0   0.0001221 0.0002197
+     global_efficiency  Wake vs N1          14      0.00115                     10    0.008545   0.01165
+     global_efficiency  Wake vs N2          14     0.001991                     13   0.0006104 0.0009471
+     global_efficiency  Wake vs N3          14     0.003408                     14   0.0001221 0.0002197
+     global_efficiency    N1 vs N2          14     0.000751                     12    0.001221  0.001831
+     global_efficiency    N1 vs N3          14     0.002205                     14   0.0001221 0.0002197
+     global_efficiency    N2 vs N3          14      0.00135                     14   0.0001221 0.0002197
+     global_efficiency   N2 vs REM          14    -0.001181                      2    0.002319  0.003367
+     global_efficiency   N3 vs REM          14    -0.002515                      0   0.0001221 0.0002197
+clustering_coefficient  Wake vs N1          14      0.02981                     12   0.0008545  0.001303
+clustering_coefficient  Wake vs N2          14      0.03001                     13   0.0006104 0.0009471
+clustering_coefficient  Wake vs N3          14      0.04449                     14   0.0001221 0.0002197
+clustering_coefficient Wake vs REM          14      0.02118                     14   0.0001221 0.0002197
+clustering_coefficient    N1 vs N3          14      0.01276                     13    0.004028  0.005665
+clustering_coefficient   N2 vs REM          14    -0.009717                      3     0.02454   0.03247
+clustering_coefficient   N3 vs REM          14     -0.01874                      3    0.006714  0.009296
+       network_entropy  Wake vs N1          14      -0.0151                      1   0.0003662 0.0006104
+       network_entropy  Wake vs N2          14     -0.01608                      2   0.0006104 0.0009471
+       network_entropy  Wake vs N3          14     -0.02295                      1   0.0003662 0.0006104
+       network_entropy Wake vs REM          14     -0.01877                      0   0.0001221 0.0002197
+       network_entropy    N1 vs N3          14    -0.006199                      1   0.0003662 0.0006104
+       network_entropy    N2 vs N3          14    -0.006973                      0   0.0001221 0.0002197
+          frontal_self  Wake vs N2          14    -0.003079                      0   0.0001221 0.0002197
+          frontal_self  Wake vs N3          14    -0.004163                      0   0.0001221 0.0002197
+          frontal_self Wake vs REM          14    -0.001407                      0   0.0001221 0.0002197
+          frontal_self    N1 vs N2          14    -0.002432                      0   0.0001221 0.0002197
+          frontal_self    N1 vs N3          14    -0.003777                      0   0.0001221 0.0002197
+          frontal_self   N1 vs REM          14   -0.0009939                      2    0.001709  0.002521
+          frontal_self    N2 vs N3          14    -0.001097                      0   0.0001221 0.0002197
+          frontal_self   N2 vs REM          14     0.001772                     14   0.0001221 0.0002197
+          frontal_self   N3 vs REM          14     0.002765                     14   0.0001221 0.0002197
+        occipital_self  Wake vs N2          14     0.002553                     14   0.0001221 0.0002197
+        occipital_self  Wake vs N3          14     0.004127                     14   0.0001221 0.0002197
+        occipital_self    N1 vs N2          14     0.002518                     14   0.0001221 0.0002197
+        occipital_self    N1 vs N3          14     0.004119                     14   0.0001221 0.0002197
+        occipital_self    N2 vs N3          14     0.001757                     14   0.0001221 0.0002197
+        occipital_self   N2 vs REM          14    -0.002074                      0   0.0001221 0.0002197
+        occipital_self   N3 vs REM          14    -0.003933                      0   0.0001221 0.0002197
+  frontal_to_occipital  Wake vs N2          14      0.00368                     14   0.0001221 0.0002197
+  frontal_to_occipital  Wake vs N3          14     0.005445                     14   0.0001221 0.0002197
+  frontal_to_occipital Wake vs REM          14     0.001524                     14   0.0001221 0.0002197
+  frontal_to_occipital    N1 vs N2          14     0.002726                     14   0.0001221 0.0002197
+  frontal_to_occipital    N1 vs N3          14     0.005077                     14   0.0001221 0.0002197
+  frontal_to_occipital   N1 vs REM          14     0.000998                     11    0.003052   0.00436
+  frontal_to_occipital    N2 vs N3          14     0.001998                     14   0.0001221 0.0002197
+  frontal_to_occipital   N2 vs REM          14     -0.00186                      0   0.0001221 0.0002197
+  frontal_to_occipital   N3 vs REM          14    -0.003915                      0   0.0001221 0.0002197
+  occipital_to_frontal  Wake vs N2          14    -0.002773                      0   0.0001221 0.0002197
+  occipital_to_frontal  Wake vs N3          14    -0.004208                      0   0.0001221 0.0002197
+  occipital_to_frontal    N1 vs N2          14    -0.002695                      0   0.0001221 0.0002197
+  occipital_to_frontal    N1 vs N3          14    -0.004156                      0   0.0001221 0.0002197
+  occipital_to_frontal    N2 vs N3          14    -0.001519                      0   0.0001221 0.0002197
+  occipital_to_frontal   N2 vs REM          14     0.002384                     14   0.0001221 0.0002197
+  occipital_to_frontal   N3 vs REM          14     0.003784                     14   0.0001221 0.0002197
+       asymmetry_index  Wake vs N2          14       0.2751                     14   0.0001221 0.0002197
+       asymmetry_index  Wake vs N3          14       0.4029                     14   0.0001221 0.0002197
+       asymmetry_index Wake vs REM          14      0.09259                     13   0.0002441 0.0004308
+       asymmetry_index    N1 vs N2          14       0.2134                     14   0.0001221 0.0002197
+       asymmetry_index    N1 vs N3          14        0.385                     14   0.0001221 0.0002197
+       asymmetry_index   N1 vs REM          14      0.05266                     11     0.01343   0.01804
+       asymmetry_index    N2 vs N3          14       0.1484                     14   0.0001221 0.0002197
+       asymmetry_index   N2 vs REM          14      -0.1803                      0   0.0001221 0.0002197
+       asymmetry_index   N3 vs REM          14      -0.3258                      0   0.0001221 0.0002197

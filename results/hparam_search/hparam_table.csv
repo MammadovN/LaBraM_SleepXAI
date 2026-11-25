@@ -1,0 +1,12 @@
+run,lr,layer_decay,balance,time_embed,normalization,seed,git_commit,best_epoch,val_macro_f1,val_kappa,val_accuracy,val_f1_N1,minutes
+hp_lr2e-4_ld0.65,0.0002,0.65,none,interpolate,uv100,0,b029920,8,0.732,0.7032,0.7826,0.4055,110.8
+hp_lr5e-4_ld0.65,0.0005,0.65,none,interpolate,uv100,0,1b57f1f,9,0.7307,0.6878,0.7671,0.4343,202.8
+hp_lr2e-4_ld0.75,0.0002,0.75,none,interpolate,uv100,0,b029920,9,0.7295,0.6901,0.7693,0.4336,110.6
+hp_lr2e-4_ld0.65_tecopy,0.0002,0.65,none,copy,uv100,0,b029920,9,0.7287,0.6948,0.7734,0.4294,111.9
+hp_lr5e-4_ld0.75,0.0005,0.75,none,interpolate,uv100,0,1b57f1f,6,0.7258,0.6905,0.7702,0.4042,121.5
+hp_lr2e-4_ld0.9,0.0002,0.9,none,interpolate,uv100,0,b029920,4,0.7229,0.7042,0.7867,0.3766,110.4
+hp_lr5e-4_ld0.9,0.0005,0.9,none,interpolate,uv100,0,b029920,6,0.7204,0.6836,0.7656,0.3961,110.6
+hp_lr2e-4_ld0.65_balweighted_loss,0.0002,0.65,weighted_loss,interpolate,uv100,0,b029920,12,0.7052,0.6545,0.7361,0.4181,111.7
+hp_lr2e-4_ld0.65_baloversample,0.0002,0.65,oversample,interpolate,uv100,0,b029920,13,0.7001,0.6526,0.7389,0.392,109.8
+hp_lr2e-4_ld0.65_normzscore,0.0002,0.65,none,interpolate,zscore,0,b029920,9,0.6976,0.6633,0.7521,0.4248,111.2
+hp_lr2e-4_ld0.65_normnight,0.0002,0.65,none,interpolate,night,0,b029920,8,0.6952,0.6594,0.75,0.3954,110.7

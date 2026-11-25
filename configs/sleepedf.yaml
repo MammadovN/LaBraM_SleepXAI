@@ -1,0 +1,58 @@
+# Final dataset protocol (Sleep-EDF Expanded, Sleep Cassette). Every parameter of
+# scripts/01_build_dataset.py and labram_sleep/data/sleepedf.py comes from this file;
+# a copy is written next to the processed data together with the build report.
+
+seed: 0                                  # subject split (fixed once, never tuned)
+
+paths:
+  raw_dir: data/SleepEDF_Raw             # read only: PhysioNet files exactly as downloaded
+  edf_subdir: physionet-sleep-data       # the 306 Sleep Cassette .edf files
+  demographics: data/SleepEDF_Raw/SC-subjects.xls
+  out_dir: data/sleepedf                 # processed data (never inside raw_dir)
+
+subjects:
+  first: 0
+  last: 82
+  nonexistent: [39, 68, 69, 78, 79]      # numbers PhysioNet never assigned
+  nights: [1, 2]
+  expected_subjects: 78
+  expected_nights: 153                   # 13/night 2, 36/night 1, 52/night 1 were lost (logged, not fatal)
+  edf20_last: 19                         # Sleep-EDF-20 = subjects 0..19, both nights
+
+signal:
+  channels: ["EEG Fpz-Cz", "EEG Pz-Oz"]  # this order in every file
+  expected_sfreq: 100.0
+  l_freq: 0.5                            # band-pass at the native rate, before resampling
+  h_freq: 45.0
+  notch: null                            # 50 Hz is the Nyquist frequency of 100 Hz data; 45 Hz low-pass removes it
+  target_sfreq: 200.0                    # LaBraM pretraining rate: 200-sample patch = 1 s
+  epoch_seconds: 30.0
+
+labels:                                  # hypnogram annotation -> class; anything else (M, ?) is dropped
+  "Sleep stage W": 0
+  "Sleep stage 1": 1
+  "Sleep stage 2": 2
+  "Sleep stage 3": 3
+  "Sleep stage 4": 3
+  "Sleep stage R": 4
+
+wake_trim_minutes: 30                    # keep Wake only from 30 min before the first to 30 min after the last sleep epoch
+
+artifacts:
+  flat_std_uv: 1.0                       # epoch flagged "flat" if any channel has std below this (µV)
+  max_abs_uv: 500.0                      # epoch flagged "extreme" if any channel exceeds ±this (µV)
+  drop: false                            # count and report only; set true to remove flagged epochs
+  report_thresholds_uv: [100, 150, 200, 250, 500]   # extra table: share of epochs above each threshold, per stage
+
+split:
+  fractions: [0.7, 0.1, 0.2]             # Sleep-EDF-78 hold-out train/val/test, subject-wise, age-stratified
+  edf20_folds: 5                         # Sleep-EDF-20 subject-wise CV
+  edf20_val_subjects: 2                  # validation subjects per fold (taken from the non-test subjects)
+
+qa:
+  hypnogram_subjects: 3                  # training subjects spanning the age range (youngest, median, oldest)
+  psd_epochs_per_stage_per_night: 20     # epochs sampled per stage and night for the mean spectra (train subjects only)
+  delta_band: [0.5, 4.0]
+  alpha_band: [8.0, 12.0]
+  occipital_channel: "EEG Pz-Oz"         # channel on which the Wake alpha peak is checked
+  psd_window_seconds: 4.0                # Welch window

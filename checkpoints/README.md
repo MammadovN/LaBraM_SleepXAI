@@ -1,9 +1,9 @@
 # Checkpoints
 
-| Fayl | Nədir |
+| File | What it is |
 |---|---|
-| `labram-base.pth` | Rəsmi LaBraM-Base pretrained çəkiləri (açarlar `student.` prefiksi ilə). `02_finetune.py` bunu yükləyir (qkv_bias=False + elektrod embedding: 223 tensorun 219-u; qalanlar fc_norm və təsnifat başlığıdır). |
+| `labram-base.pth` | Official LaBraM-Base pre-trained weights (keys carry the `student.` prefix). `02_finetune.py` loads it (qkv_bias=False + electrode embedding: 219 of 223 tensors; the rest are fc_norm and the classification head). |
 
-Fine-tune olunmuş modellər `runs/<run>/checkpoint-best.pth`-dədir. Hər checkpoint öz arqumentlərini
-(normalization, split_key, kanallar), train/val subyektlərini və kodun git commit-ini saxlayır;
-`03`–`08` skriptləri bunları checkpoint-dən oxuyur və təlim subyektləri üzərində qiymətləndirməni dayandırır.
+Fine-tuned models are stored in `runs/<run>/checkpoint-best.pth`. Each checkpoint stores its own arguments
+(normalization, split_key, channels), its train/val subjects and the git commit of the code;
+scripts `03`–`08` read these from the checkpoint and refuse to evaluate on training subjects.
